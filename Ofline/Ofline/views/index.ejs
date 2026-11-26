@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<%- include('partials/head') %>
+<body>
+  <%- include('partials/topbar') %>
+  <div class="layout">
+    <%- include('partials/sidebar') %>
+    <main class="content">
+      <h1>Documentação Oficial Offline</h1>
+      <% if (techs.length === 0) { %>
+        <div class="aviso">
+          <strong>Nenhuma documentação baixada ainda.</strong>
+          <p>Em um computador com internet, rode <code>npm run baixar-docs</code> na pasta do projeto e depois reinicie o servidor.</p>
+        </div>
+      <% } else { %>
+        <p>Cópia local da documentação oficial. O botão <strong>EN / PT</strong> no topo alterna entre o original em inglês e a versão oficial em português, quando a própria documentação publica uma.</p>
+        <% if (escopoProva) { %>
+          <% var vis = techs.filter(function(t){ return !t.projeto; }).reduce(function(n, t){ return n + t.pages.length; }, 0); %>
+          <div class="aviso"><strong>Escopo da prova:</strong> exibindo só as páginas da documentação oficial relacionadas ao conteúdo da prova (<%= vis %> páginas). As páginas exibidas não foram alteradas.</div>
+        <% } %>
+        <div class="tech-grid">
+          <% techs.forEach(function(t) { %>
+            <a class="tech-card" href="/docs/<%= t.id %>">
+              <strong><%= t.name %></strong>
+              <span><%= t.description %></span>
+              <span><%= t.pages.length %> página(s)<%= t.ptCount ? ' · ' + t.ptCount + ' em português' : '' %><%= t.version ? ' · ' + t.version : '' %></span>
+            </a>
+          <% }) %>
+        </div>
+        <p class="note">Cada página mostra o endereço da fonte oficial de onde foi copiada. Este sistema funciona totalmente sem internet.</p>
+      <% } %>
+    </main>
+  </div>
+</body>
+</html>

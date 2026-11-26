@@ -1,0 +1,29 @@
+{
+  "id": "saep-natacao",
+  "name": "Projeto: Saep Natação",
+  "description": "Sistema da escola de natação (Node + Express + MySQL): código, banco, DER e documentação. Material do aluno, não é documentação oficial.",
+  "autor": "Gedian Gabriel Funka",
+  "paginas": [
+    { "categoria": "Visão geral", "slug": "visao-geral", "titulo": "Resumo do sistema", "arquivo": "visao-geral.md" },
+
+    { "categoria": "Entregas", "slug": "entregas/documentacao", "titulo": "Documentação de software (Anexo 1)", "arquivo": "_gerado/documentacao.html", "download": "Gedian_Funka/entregas/documentacao.docx" },
+    { "categoria": "Entregas", "slug": "entregas/der", "titulo": "DER (modelo entidade-relacionamento)", "arquivo": "Gedian_Funka/entregas/Modelo DER.png" },
+    { "categoria": "Entregas", "slug": "entregas/script-sql", "titulo": "Script.sql", "arquivo": "Gedian_Funka/entregas/Script.sql" },
+
+    { "categoria": "Backend (Node + Express)", "slug": "backend/app", "titulo": "app.js (rotas da API)", "arquivo": "Gedian_Funka/backend/app.js" },
+    { "categoria": "Backend (Node + Express)", "slug": "backend/db", "titulo": "db.js (conexão MySQL)", "arquivo": "Gedian_Funka/backend/db.js" },
+    { "categoria": "Backend (Node + Express)", "slug": "backend/package", "titulo": "package.json", "arquivo": "Gedian_Funka/backend/package.json" },
+
+    { "categoria": "Frontend", "slug": "frontend/api", "titulo": "api.js (fetch)", "arquivo": "Gedian_Funka/frontend/api.js" },
+    { "categoria": "Frontend", "slug": "frontend/login-html", "titulo": "login.html", "arquivo": "Gedian_Funka/frontend/login.html" },
+    { "categoria": "Frontend", "slug": "frontend/login-js", "titulo": "login.js", "arquivo": "Gedian_Funka/frontend/login.js" },
+    { "categoria": "Frontend", "slug": "frontend/sessao-js", "titulo": "sessao.js (logout e expiração)", "arquivo": "Gedian_Funka/frontend/sessao.js" },
+    { "categoria": "Frontend", "slug": "frontend/principal-html", "titulo": "principal.html", "arquivo": "Gedian_Funka/frontend/principal.html" },
+    { "categoria": "Frontend", "slug": "frontend/responsavel-html", "titulo": "responsavel.html", "arquivo": "Gedian_Funka/frontend/responsavel.html" },
+    { "categoria": "Frontend", "slug": "frontend/responsavel-js", "titulo": "responsavel.js (CRUD e busca)", "arquivo": "Gedian_Funka/frontend/responsavel.js" },
+    { "categoria": "Frontend", "slug": "frontend/filho-html", "titulo": "filho.html", "arquivo": "Gedian_Funka/frontend/filho.html" },
+    { "categoria": "Frontend", "slug": "frontend/filho-js", "titulo": "filho.js", "arquivo": "Gedian_Funka/frontend/filho.js" },
+    { "categoria": "Frontend", "slug": "frontend/agendamentos-html", "titulo": "agendamentos.html", "arquivo": "Gedian_Funka/frontend/agendamentos.html" },
+    { "categoria": "Frontend", "slug": "frontend/agendamento-js", "titulo": "agendamento.js (listagem e alterar data)", "arquivo": "Gedian_Funka/frontend/agendamento.js" }
+  ]
+}
